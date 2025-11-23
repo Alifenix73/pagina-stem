@@ -1,0 +1,112 @@
+.contacto-container {
+  background-color: #0c1a2b;
+  padding: 60px 20px;
+  color: white;
+  font-family: 'Comic Sans MS', sans-serif;
+  text-align: center;
+}
+
+.titulo-contacto {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #FFA860;
+}
+
+.contacto-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.formulario-contacto {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  padding: 12px;
+  border: 2px solid #f05a28;
+  border-radius: 6px;
+  background-color: #14273f;
+  color: white;
+  font-size: 1rem;
+  font-family: 'Comic Sans MS', sans-serif;
+}
+
+.formulario-contacto input::placeholder,
+.formulario-contacto textarea::placeholder {
+  color: #cccccc;
+}
+
+.formulario-contacto button {
+  background-color: #f05a28;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Comic Sans MS', sans-serif;
+}
+
+.formulario-contacto button:hover {
+  background-color: #ff7b47;
+}
+
+.info-contacto {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+.whatsapp-boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #25D366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.datos-contacto {
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.datos-contacto a {
+  color: #FFA860;
+  text-decoration: underline;
+}
+
+.mensaje-confirmacion {
+  font-size: 1.1rem;
+  color: #FFA860;
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-family: 'Comic Sans MS', sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contacto-contenido {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .formulario-contacto,
+  .info-contacto {
+    width: 100%;
+    max-width: 400px;
+  }
+}

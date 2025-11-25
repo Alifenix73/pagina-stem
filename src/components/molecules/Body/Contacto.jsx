@@ -33,6 +33,13 @@ const Contacto = () => {
   return (
     <section id="contacto" className="contacto-container">
       <h2 className="titulo-contacto">Contáctanos</h2>
+
+      {/* Texto introductorio que pediste */}
+      <p className="intro-contacto">
+        Cuéntanos si te interesa capacitación, desarrollo de materiales o consultoría,
+        y te responderemos a la brevedad.
+      </p>
+
       <div className="contacto-contenido">
         {enviado ? (
           <p className="mensaje-confirmacion">Gracias por tu mensaje. Te responderemos pronto.</p>
@@ -45,7 +52,15 @@ const Contacto = () => {
             <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com" />
 
             <label htmlFor="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+
+            {/* Placeholder actualizado */}
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              required
+              placeholder="Escribe tu mensaje aquí… (puedes incluir el número del servicio que te interesa: 1. Cursos, 2. Materiales, 3. Consultoría)"
+            ></textarea>
 
             <button type="submit">Enviar</button>
           </form>
@@ -53,8 +68,9 @@ const Contacto = () => {
 
         <div className="info-contacto">
           <p>También puedes escribirnos por WhatsApp:</p>
+
           <a
-            href="https://wa.me/522293731604?text=Hola%2C%20me%20gustaría%20más%20información%20sobre%20los%20cursos"
+            href="https://wa.me/522293731604?text=Hola%2C%20me%20gustaría%20más%20información%20sobre%20los%20servicios%20de%20STEM%20Instituto%20México"
             target="_blank"
             rel="noopener noreferrer"
             className="whatsapp-boton"

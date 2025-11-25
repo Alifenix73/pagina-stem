@@ -8,6 +8,10 @@ const Header = () => {
     setMenuAbierto(!menuAbierto);
   };
 
+  const cerrarMenu = () => {
+    setMenuAbierto(false);
+  };
+
   return (
     <header className="header">
       {/* Logo alineado a la izquierda */}
@@ -21,13 +25,30 @@ const Header = () => {
         ☰
       </button>
 
-      {/* Contenedor para centrar el menú */}
+      {/* Contenedor del menú */}
       <div className="nav-wrapper">
         <nav className={`nav ${menuAbierto ? 'activo' : ''}`}>
-          <a href="#inicio" onClick={() => setMenuAbierto(false)}>Inicio</a>
-          <a href="#nosotros" onClick={() => setMenuAbierto(false)}>Nosotros</a>
-          <a href="#cursos" onClick={() => setMenuAbierto(false)}>Cursos</a>
-          <a href="#contacto" onClick={() => setMenuAbierto(false)}>Contacto</a>
+
+          <a href="#inicio" onClick={cerrarMenu}>Inicio</a>
+          <a href="#nosotros" onClick={cerrarMenu}>Nosotros</a>
+
+          {/* Dropdown Servicios */}
+          <div className="dropdown">
+            <span className="dropbtn">Servicios ▾</span>
+            <div className="dropdown-content">
+              <a href="#servicios-cursos" onClick={cerrarMenu}>
+                Cursos y Programas de Capacitación
+              </a>
+              <a href="#servicios-materiales" onClick={cerrarMenu}>
+                Desarrollo de Materiales Profesionales
+              </a>
+              <a href="#servicios-consultorias" onClick={cerrarMenu}>
+                Consultorías Especializadas
+              </a>
+            </div>
+          </div>
+
+          <a href="#contacto" onClick={cerrarMenu}>Contacto</a>
         </nav>
       </div>
     </header>
@@ -35,3 +56,4 @@ const Header = () => {
 };
 
 export default Header;
+

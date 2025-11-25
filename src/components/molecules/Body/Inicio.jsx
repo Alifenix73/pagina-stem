@@ -14,13 +14,19 @@ const Inicio = () => {
         </div>
       </div>
 
-      {/* Agrupamos subtítulo e introducción */}
       <div className="bloque-texto">
-        <h4 className="subtitulo">CAPACITACIÓN A TU ALCANCE</h4>
+        <h4 className="subtitulo">SOLUCIONES TÉCNICAS A TU ALCANCE</h4>
+
         <p className="intro-inicio">
-          En STEM Instituto México ofrecemos programas de capacitación práctica y accesible en áreas clave.
-          Nuestros cursos están pensados para ayudarte a crecer personal y profesionalmente,
-          sin importar tu nivel previo de experiencia.
+          En STEM Instituto México ofrecemos cursos y programas de capacitación
+          técnica, desarrollo de materiales profesionales y consultorías
+          especializadas en ingeniería, energía e innovación tecnológica.
+        </p>
+
+        <p className="intro-inicio">
+          Nuestros servicios están diseñados para apoyar a empresas,
+          instituciones y gobiernos en México y Latinoamérica, traduciendo el
+          conocimiento técnico en resultados reales.
         </p>
       </div>
     </section>

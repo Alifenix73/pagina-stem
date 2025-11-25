@@ -1,0 +1,269 @@
+/* ==============================
+   SECCIÓN SERVICIOS (GENERAL)
+   ============================== */
+
+.servicios-container {
+  width: 100%;
+  background-color: #0c1a2b;
+  color: #f2f2f2;
+  padding: 70px 14px 32px; /* menos alto */
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Para que al hacer clic en el menú
+   la sección quede justo debajo del header fijo */
+#servicios-cursos,
+#servicios-materiales,
+#servicios-consultorias {
+  scroll-margin-top: 80px;
+}
+
+/* ==============================
+   HERO: RESUMEN DE SERVICIOS
+   ============================== */
+
+.servicios-hero {
+  max-width: 1000px;
+  margin: 0 auto 24px; /* antes más grande */
+  text-align: center;
+}
+
+.servicios-titulo {
+  font-size: 1.7rem;
+  color: #f05a28;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.servicios-intro {
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: #ffa860;
+  margin-bottom: 18px;
+}
+
+/* TARJETAS RESUMEN (Cursos / Materiales / Consultorías) */
+
+.servicios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;               /* menos separación */
+  justify-content: center;
+}
+
+.servicio-card {
+  background: #122245;
+  border-radius: 8px;
+  padding: 10px 10px;
+  max-width: 290px;
+  flex: 1 1 220px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+  text-align: left;
+  border: 1px solid rgba(240, 90, 40, 0.4);
+}
+
+.servicio-card h3 {
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.servicio-card p {
+  font-size: 0.86rem;
+  line-height: 1.35;
+  margin-bottom: 8px;
+  color: #e5e5e5;
+}
+
+.btn-servicio {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #f05a28;
+  color: #f05a28;
+  font-size: 0.78rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-servicio:hover {
+  background-color: #f05a28;
+  color: #0c1a2b;
+}
+
+/* ==============================
+   BLOQUES DE DETALLE
+   (Cursos / Materiales / Consultorías)
+   ============================== */
+
+.servicios-detalle {
+  max-width: 1100px;
+  margin: 0 auto 32px;  /* menos separación entre bloques */
+  text-align: left;
+  min-height: calc(100vh - 140px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.detalle-titulo {
+  font-size: 1.45rem;
+  color: #f05a28;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.detalle-intro {
+  font-size: 0.88rem;
+  line-height: 1.4;
+  margin-bottom: 14px;
+  color: #ffa860;
+}
+
+/* GRID REUTILIZABLE PARA CADA ÁREA */
+
+.categorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px; /* muy compacto */
+}
+
+.categoria-card {
+  background-color: #122245;
+  border-radius: 8px;
+  padding: 10px 10px 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 168, 96, 0.5);
+}
+
+.categoria-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.categoria-card p {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #e5e5e5;
+  margin-bottom: 3px;
+}
+
+.categoria-card ul {
+  list-style: disc;
+  padding-left: 14px;
+  margin: 3px 0 0;
+}
+
+.categoria-card li {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #e5e5e5;
+}
+
+/* Notas especiales */
+.nota-categoria {
+  margin-top: 4px;
+  font-size: 0.82rem;
+  color: #ffd4a3;
+}
+
+.nota-dc3 {
+  margin-top: 14px;
+  font-size: 0.86rem;
+  color: #ffd4a3;
+  text-align: center;
+}
+
+/* ==============================
+   RESPONSIVE – TABLET
+   ============================== */
+
+@media (max-width: 992px) {
+  .servicios-container {
+    padding: 68px 12px 28px;
+  }
+
+  .servicios-hero {
+    margin-bottom: 20px;
+  }
+
+  .servicios-titulo {
+    font-size: 1.6rem;
+  }
+
+  .servicios-intro {
+    font-size: 0.88rem;
+  }
+
+  .detalle-titulo {
+    font-size: 1.35rem;
+  }
+
+  .categorias-grid {
+    gap: 8px;
+  }
+
+  .categoria-card {
+    padding: 9px 9px 11px;
+  }
+}
+
+/* ==============================
+   RESPONSIVE – MÓVIL
+   ============================== */
+
+@media (max-width: 600px) {
+  .servicios-container {
+    padding: 66px 8px 24px;
+  }
+
+  .servicios-hero {
+    margin-bottom: 18px;
+  }
+
+  .servicios-titulo {
+    font-size: 1.45rem;
+  }
+
+  .servicios-intro {
+    font-size: 0.86rem;
+  }
+
+  .servicio-card {
+    max-width: 100%;
+    padding: 9px 9px;
+  }
+
+  .servicio-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .servicio-card p {
+    font-size: 0.84rem;
+  }
+
+  .servicios-detalle {
+    margin-bottom: 26px;
+  }
+
+  .detalle-titulo {
+    font-size: 1.3rem;
+  }
+
+  .detalle-intro {
+    font-size: 0.86rem;
+  }
+
+  .categoria-card h3 {
+    font-size: 0.9rem;
+  }
+
+  .categoria-card p,
+  .categoria-card li {
+    font-size: 0.82rem;
+  }
+}

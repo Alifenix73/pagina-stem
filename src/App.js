@@ -6,7 +6,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import BasicLayout from './components/templates/BasicLayout/BasicLayout';
 import Inicio from './components/molecules/Body/Inicio';
 import Nosotros from './components/molecules/Body/Nosotros';
-import Cursos from './components/molecules/Body/Cursos';
+import Servicios from './components/molecules/Body/Servicios';
 import Contacto from './components/molecules/Body/Contacto';
 import PieDePagina from './components/molecules/Body/PieDePagina';
 import Gracias from './components/molecules/Body/Gracias'; 
@@ -24,7 +24,7 @@ function App() {
                 <BasicLayout logoUrl={logo} />
                 <Inicio />
                 <Nosotros />
-                <Cursos />
+                <Servicios />
                 <Contacto />
                 <PieDePagina />
               </>

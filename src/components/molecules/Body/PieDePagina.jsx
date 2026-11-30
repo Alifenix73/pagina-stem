@@ -8,11 +8,11 @@ const PieDePagina = () => {
   return (
     <footer className="pie-container">
       <div className="pie-logo">
-        <img src={logo} alt="Logo Energy Consulting and Services" />
+        <img src={logo} alt="Logotipo de STEM Instituto México" />
       </div>
 
       <div className="pie-info">
-        <p className="pie-text">© 2025 STEM Instituto México. Todos los derechos reservados.</p>
+        <p className="pie-text">© 2027 STEM Instituto México. Todos los derechos reservados.</p>
         <ModalPrivacidad />
       </div>
 

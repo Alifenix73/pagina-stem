@@ -2,7 +2,7 @@
   background-color: #0c1a2b;
   padding: 60px 20px;
   color: white;
-  font-family: 'Comic Sans MS', sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
   text-align: center;
 }
 
@@ -47,7 +47,7 @@
   background-color: #14273f;
   color: white;
   font-size: 1rem;
-  font-family: 'Comic Sans MS', sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
 }
 
 .formulario-contacto input::placeholder,
@@ -64,7 +64,7 @@
   font-weight: bold;
   cursor: pointer;
   transition: background-color 0.3s ease;
-  font-family: 'Comic Sans MS', sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
 }
 
 .formulario-contacto button:hover {
@@ -105,7 +105,7 @@
   margin-top: 20px;
   text-align: center;
   font-weight: bold;
-  font-family: 'Comic Sans MS', sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
 }
 
 /* Responsive */

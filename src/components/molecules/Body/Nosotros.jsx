@@ -16,7 +16,7 @@ const Nosotros = () => {
             <p>
               Somos un centro de formación técnica, desarrollo de materiales profesionales
               y consultoría especializada enfocado en ingeniería, automatización, energía
-              e innovación tecnológica. Diseñamos cursos con constancia DC-3, materiales
+              e innovación tecnológica. Diseñamos cursos con constancias de participación según el programa, materiales
               claros y utilizables, y soluciones prácticas para empresas, instituciones
               y gobiernos.
             </p>

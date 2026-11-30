@@ -1,4 +1,7 @@
 .inicio-container {
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
   background-color: #0a1728;
   color: white;
   padding: 30px 20px 50px;
@@ -78,3 +81,24 @@
     font-size: 0.95rem;
   }
 }
+
+/* Nieve ligera de temporada: no tapa imágenes, textos ni enlaces. */
+.nieve-inicio { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.copo-inicio {
+  position: absolute;
+  top: -10%;
+  left: var(--posicion);
+  color: rgba(255, 255, 255, .68);
+  font-size: var(--tamano);
+  opacity: .6;
+  text-shadow: 0 0 5px rgba(255,255,255,.3);
+  animation: nieve-cae var(--duracion) linear infinite;
+  animation-delay: var(--retraso);
+}
+@keyframes nieve-cae {
+  from { transform: translate3d(-9px, -15vh, 0) rotate(0); }
+  to { transform: translate3d(13px, 115vh, 0) rotate(70deg); }
+}
+.inicio-container > .contenido, .inicio-container > .bloque-texto { position: relative; z-index: 1; }
+@media (max-width: 768px) { .copo-inicio { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .copo-inicio { animation: none; opacity: .2; top: 35%; } }

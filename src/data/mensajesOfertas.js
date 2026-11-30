@@ -1,0 +1,23 @@
+/* Mensajes promocionales breves; los temarios completos permanecen en el catálogo. */
+export const mensajesOfertas = {
+  "seguridad-industrial": { frase: "Capacitación esencial para gestionar tareas industriales de alto riesgo.", destacados: ["Prevención de riesgos eléctricos", "Seguridad en trabajos en altura", "Prácticas para espacios confinados"] },
+  "mantenimiento": { frase: "Fortalece las competencias para mantener equipos y procesos en operación.", destacados: ["Mantenimiento industrial", "Neumática e hidráulica", "Instrumentación y control", "Controladores PLC"] },
+  "diseno": { frase: "Del plano a la pieza: integra las herramientas fundamentales del diseño mecánico.", destacados: ["Lectura y elaboración de planos", "Diseño asistido con AutoCAD", "Modelado tridimensional en SolidWorks"] },
+  "automatizacion": { frase: "Construye una base técnica para comprender y operar sistemas automatizados.", destacados: ["Programación básica de PLC", "Instrumentación y control", "Control eléctrico de máquinas", "Neumática e hidráulica"] },
+  "calidad": { frase: "Mejora la consistencia de los procesos mediante medición y control.", destacados: ["Principios de calidad", "Medición y metrología", "Normalización aplicada"] },
+  "administrativo": { frase: "Herramientas prácticas para organizar, planear y administrar el trabajo.", destacados: ["Informática y diseño", "Gestión de proyectos", "Contabilidad y costos"] },
+  "energia": { frase: "Desarrolla conocimientos aplicados a instalaciones energéticas y climatización.", destacados: ["Sistemas de generación de energía", "Refrigeración", "Aire acondicionado"] },
+  "programacion": { frase: "Convierte problemas técnicos en soluciones estructuradas y calculables.", destacados: ["Lógica y algoritmos", "Fundamentos de programación", "Métodos numéricos"] },
+  "pensamiento-critico": { frase: "Del síntoma a la solución: aprende a encontrar causas antes de actuar.", destacados: ["Pensamiento basado en evidencias", "Análisis de causa raíz", "Priorización de acciones"] },
+  "cultura": { frase: "Convierte los valores de la organización en hábitos de colaboración.", destacados: ["Compromiso laboral", "Aprendizaje continuo", "Colaboración entre áreas"] },
+  "datos-decisiones": { frase: "Toma decisiones con información clara, no solo con intuiciones.", destacados: ["Indicadores y gráficos", "Comparación de escenarios", "Recomendaciones basadas en datos"] },
+  "negociacion": { frase: "Construye acuerdos útiles sin sacrificar las relaciones de trabajo.", destacados: ["Escucha e intereses", "Manejo de desacuerdos", "Acuerdos y compromisos"] },
+  "proyectos-operativos": { frase: "Da estructura y seguimiento a los proyectos de mejora cotidiana.", destacados: ["Alcance y entregables", "Responsables y cronogramas", "Riesgos y seguimiento"] },
+  "liderazgo-equipos": { frase: "Lidera con claridad: comunica, delega y acompaña el desempeño.", destacados: ["Comunicación y retroalimentación", "Delegación efectiva", "Motivación y coordinación"] },
+  "vision-negocio": { frase: "Transforma oportunidades en iniciativas con valor para la empresa.", destacados: ["Detección de oportunidades", "Costos y beneficios", "Casos de negocio"] },
+  "comunicacion": { frase: "Haz que las ideas se entiendan y las conversaciones generen acuerdos.", destacados: ["Comunicación asertiva", "Escucha activa", "Retroalimentación constructiva"] },
+  "equipos-conflictos": { frase: "Fortalece equipos capaces de colaborar y resolver desacuerdos.", destacados: ["Roles y coordinación", "Resolución de conflictos", "Acuerdos entre áreas"] },
+  "adaptabilidad": { frase: "Prepara a tu equipo para responder a cambios y nuevos retos.", destacados: ["Adaptación al cambio", "Aprendizaje continuo", "Resiliencia organizacional"] },
+  "inteligencia-emocional": { frase: "Desarrolla herramientas para relacionarse mejor en momentos de presión.", destacados: ["Autoconocimiento", "Autorregulación", "Empatía y relaciones laborales"] },
+  "gestion-tiempo": { frase: "Organiza prioridades y mejora el uso del tiempo de trabajo.", destacados: ["Planeación diaria", "Gestión de prioridades", "Hábitos de productividad"] },
+};

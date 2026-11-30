@@ -1,0 +1,26 @@
+/* Catálogo permanente: botones compactos que abren un temario sin salir de Servicios. */
+.liderazgo-seccion { box-sizing: border-box; margin: 27px 0 30px; border-top: 1px solid #ffa86066; padding: 26px 0 8px; scroll-margin-top: 87px; font-family: 'Inter', Arial, sans-serif; }
+.liderazgo-encabezado { text-align: center; max-width: 770px; margin: 0 auto 21px; }
+.liderazgo-encabezado .liderazgo-sobretitulo { font-size: .77rem; text-transform: uppercase; letter-spacing: .12em; color: #ffa860; font-weight: 800; margin-bottom: 7px; }
+.liderazgo-encabezado h3 { color: #f05a28; font-size: clamp(1.45rem, 3vw, 1.9rem); margin: 0 0 9px; }
+.liderazgo-encabezado p { font-size: .93rem; line-height: 1.55; color: #f1f1f1; }
+.liderazgo-botones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 11px; }
+.liderazgo-curso-boton { display: flex; justify-content: space-between; gap: 12px; align-items: center; text-align: left; padding: 14px; min-height: 80px; font: 600 .91rem/1.4 'Inter', Arial, sans-serif; color: #fff; background: #122245; border: 1px solid #ffa86070; border-radius: 9px; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,.25); }
+.liderazgo-curso-boton:hover, .liderazgo-curso-boton.activo { background: #1b3456; border-color: #f05a28; }
+.liderazgo-curso-boton:focus-visible { outline: 2px solid #ffa860; outline-offset: 3px; }
+.liderazgo-curso-boton span { flex: 1; }
+.liderazgo-curso-boton strong { color: #ffd4a3; white-space: nowrap; font-size: .84rem; }
+.liderazgo-detalle { margin-top: 16px; padding: 21px; border: 1px solid #ffa86050; background: #101e34; border-radius: 10px; text-align: left; }
+.liderazgo-detalle-titulo { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: space-between; }
+.liderazgo-detalle h4 { font-size: 1.2rem; color: #ffa860; margin: 0 0 10px; }
+.liderazgo-detalle-titulo > span { color: #ffd4a3; font-size: .9rem; font-weight: 800; }
+.liderazgo-detalle h5 { font-size: .97rem; margin: 18px 0 10px; color: #ffa860; }
+.liderazgo-detalle p { font-size: .9rem; color: #eee; line-height: 1.5; margin: 8px 0; }
+.liderazgo-detalle ol { padding: 0 0 0 24px; margin: 0 0 16px; }
+.liderazgo-detalle li { padding: 8px 0 8px 1px; border-bottom: 1px solid #ffffff1c; font-size: .9rem; line-height: 1.45; color: #eee; }
+.liderazgo-detalle li strong { white-space: nowrap; margin-left: 10px; color: #ffd4a3; }
+.liderazgo-instruccion { text-align: center; color: #ffd4a3 !important; }
+.liderazgo-consulta { display: inline-block; margin-top: 12px; color: #0a1728; background: #ffa860; border-radius: 6px; text-decoration: none; font-weight: 800; padding: 10px 15px; font-size: .9rem; }
+.liderazgo-consulta:hover { background: #f05a28; }
+.liderazgo-beneficios { margin: 18px 0 0; text-align: left; background: #f05a2813; border-left: 3px solid #f05a28; color: #ffdfb9; padding: 12px 16px; line-height: 1.6; font-size: .88rem; }
+@media (max-width: 600px) { .liderazgo-detalle { padding: 17px 13px; } .liderazgo-botones { gap: 8px; } .liderazgo-curso-boton { min-height: 67px; padding: 12px; } }

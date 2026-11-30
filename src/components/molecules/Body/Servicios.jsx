@@ -1,4 +1,5 @@
 import './Servicios.css';
+import LiderazgoDesarrollo from './LiderazgoDesarrollo';
 
 const Servicios = () => {
   return (
@@ -149,9 +150,11 @@ const Servicios = () => {
           </div>
         </div>
 
+        <LiderazgoDesarrollo />
+
         <p className="nota-dc3">
-          Todos nuestros cursos incluyen constancia de habilidades DC-3 avalada por la
-          Secretaría del Trabajo y Previsión Social, conforme a la normatividad vigente.
+          Los programas incluyen la constancia correspondiente al curso contratado,
+          de acuerdo con sus características y condiciones de capacitación.
         </p>
       </div>
 
